@@ -1,11 +1,11 @@
-"""Main entrypoint for Vision & Handwriting Studio."""
+"""Main entrypoint for Vision & Handwriting AI Exhibition Studio."""
 
 from __future__ import annotations
 
 import streamlit as st
 
 st.set_page_config(
-    page_icon=":material/document_scanner:",
+    page_icon=":material/emoji_events:",
     layout="wide",
 )
 
@@ -14,10 +14,19 @@ if "run_history" not in st.session_state:
 
 pages = [
     st.Page(
+        "app_pages/exhibition.py",
+        title="Showcase",
+        icon=":material/emoji_events:",
+        default=True,
+        help=(
+            "AI Exhibition overview with live model benchmarks, architecture diagram, "
+            "and quick-launch cards for every demo station."
+        ),
+    ),
+    st.Page(
         "app_pages/assistant.py",
         title="AI Assistant",
         icon=":material/smart_toy:",
-        default=True,
         help=(
             "Chat with the Vision & Handwriting AI to detect objects, transcribe "
             "handwriting, classify digits, and check accuracy in one place."
