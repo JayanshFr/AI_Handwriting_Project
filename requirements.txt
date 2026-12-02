@@ -1,0 +1,9 @@
+streamlit>=1.68.0
+streamlit-drawable-canvas>=0.13.0
+tensorflow>=2.22.0
+numpy>=2.0.0
+pandas>=2.0.0
+pillow>=11.0.0
+ultralytics>=8.4.0
+torch>=2.5.0
+opencv-python>=4.7.0

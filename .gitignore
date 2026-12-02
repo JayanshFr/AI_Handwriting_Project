@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+venv_stable/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS / editor / local agent dirs
+.DS_Store
+.agents/
+.claude/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Compiled native binary and auto-downloaded YOLO weights
+vision_ocr
+yolo11s.pt
